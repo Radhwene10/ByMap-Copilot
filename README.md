@@ -165,6 +165,15 @@ Details: [run 1](evaluation/results/photos_run1.md) ([answers](evaluation/result
 
 **Fixed after run 3.** `check_offer()` now treats ٩ and 9 as the same digit. I replayed the saved run 3 answers through the new code, without calling the model again. The couscous price is kept, which would give 47/48 for the photos. The text score does not change. The tables show the scores measured before this fix.
 
+### Monthly cost for one shop
+
+For a shop that publishes 20 offers a month, at Google's paid prices:
+
+- Typed offers: about $0.014, or $0.028 if every offer is generated again after the owner's answers.
+- Offers from a photo: about $0.021, or $0.035 with a second generation.
+
+These figures use the average cost measured in the final evaluation run and cover only the model, not hosting.
+
 ### How far to trust these numbers
 
 - 20 requests and 8 photos are small sets.
