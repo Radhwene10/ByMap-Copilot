@@ -1,0 +1,1606 @@
+{
+  "1a": {
+    "shop_input": {
+      "name": "Café Jasmin",
+      "category": "café",
+      "city": "Sidi Bouzid",
+      "offer": "cappuccino and croissant 6 DT until 31 January 2027"
+    },
+    "seconds": 1.8,
+    "final": {
+      "offer": {
+        "title": "Offre Café Jasmin",
+        "products": [
+          "cappuccino",
+          "croissant"
+        ],
+        "discount": null,
+        "price": 6,
+        "start_date": null,
+        "end_date": "2027-01-31",
+        "conditions": []
+      },
+      "posts": {
+        "fr": "Profitez de notre offre au Café Jasmin : cappuccino et croissant pour seulement 6 DT, valable jusqu'au 31 janvier 2027.",
+        "ar": "عرض خاص من مقهى ياسمين: كابتشينو وكرواسان بـ 6 دنانير فقط، العرض ساري حتى 31 يناير 2027.",
+        "derja": "عرض من عند Café Jasmin: كابتشينو وكرواسان بـ 6 دينار كهو، العرض يقعد ساري حتى لـ 31 جانفي 2027."
+      },
+      "evidence": {
+        "price": "6 DT",
+        "discount": null,
+        "start_date": null,
+        "end_date": "31 January 2027"
+      },
+      "ambiguous": [],
+      "misleading_wording": [],
+      "to_complete": [
+        "start_date",
+        "conditions"
+      ]
+    },
+    "raw": {
+      "offer": {
+        "title": "Offre Café Jasmin",
+        "products": [
+          "cappuccino",
+          "croissant"
+        ],
+        "discount": {
+          "type": "other",
+          "value": null,
+          "buy": null,
+          "get": null
+        },
+        "price": 6,
+        "start_date": null,
+        "end_date": "2027-01-31",
+        "conditions": []
+      },
+      "posts": {
+        "fr": "Profitez de notre offre au Café Jasmin : cappuccino et croissant pour seulement 6 DT, valable jusqu'au 31 janvier 2027.",
+        "ar": "عرض خاص من مقهى ياسمين: كابتشينو وكرواسان بـ 6 دنانير فقط، العرض ساري حتى 31 يناير 2027.",
+        "derja": "عرض من عند Café Jasmin: كابتشينو وكرواسان بـ 6 دينار كهو، العرض يقعد ساري حتى لـ 31 جانفي 2027."
+      },
+      "evidence": {
+        "price": "6 DT",
+        "discount": null,
+        "start_date": null,
+        "end_date": "31 January 2027"
+      },
+      "ambiguous": [],
+      "misleading_wording": []
+    },
+    "model": "gemini-3.1-flash-lite",
+    "input_tokens": 907,
+    "output_tokens": 339
+  },
+  "1b": {
+    "shop_input": {
+      "name": "Café Jasmin",
+      "category": "café",
+      "city": "Sidi Bouzid",
+      "offer": "-20% sur tous les gâteaux ce weekend"
+    },
+    "seconds": 39.32,
+    "final": {
+      "offer": {
+        "title": "Promotion sur les gâteaux au Café Jasmin",
+        "products": [
+          "gâteaux"
+        ],
+        "discount": {
+          "type": "percentage",
+          "value": 20,
+          "buy": null,
+          "get": null
+        },
+        "price": null,
+        "start_date": "2027-01-09",
+        "end_date": "2027-01-10",
+        "conditions": []
+      },
+      "posts": {
+        "fr": "Profitez de -20% sur tous les gâteaux au Café Jasmin ce weekend !",
+        "ar": "استمتعوا بخصم 20% على جميع أنواع الكعك في مقهى ياسمين نهاية هذا الأسبوع!",
+        "derja": "تمتعوا بـ 20% تخفيض على قاطو في Café Jasmin في الويكاند هذا!"
+      },
+      "evidence": {
+        "price": null,
+        "discount": "-20%",
+        "start_date": "ce weekend",
+        "end_date": "ce weekend"
+      },
+      "ambiguous": [],
+      "misleading_wording": [],
+      "to_complete": [
+        "conditions"
+      ]
+    },
+    "raw": {
+      "offer": {
+        "title": "Promotion sur les gâteaux au Café Jasmin",
+        "products": [
+          "gâteaux"
+        ],
+        "discount": {
+          "type": "percentage",
+          "value": 20,
+          "buy": null,
+          "get": null
+        },
+        "price": null,
+        "start_date": "2027-01-09",
+        "end_date": "2027-01-10",
+        "conditions": []
+      },
+      "posts": {
+        "fr": "Profitez de -20% sur tous les gâteaux au Café Jasmin ce weekend !",
+        "ar": "استمتعوا بخصم 20% على جميع أنواع الكعك في مقهى ياسمين نهاية هذا الأسبوع!",
+        "derja": "تمتعوا بـ 20% تخفيض على قاطو في Café Jasmin في الويكاند هذا!"
+      },
+      "evidence": {
+        "price": null,
+        "discount": "-20%",
+        "start_date": "ce weekend",
+        "end_date": "ce weekend"
+      },
+      "ambiguous": [],
+      "misleading_wording": []
+    },
+    "model": "gemini-3.1-flash-lite",
+    "input_tokens": 899,
+    "output_tokens": 297
+  },
+  "2a": {
+    "shop_input": {
+      "name": "Pizzeria Napoli",
+      "category": "pizzeria",
+      "city": "Sfax",
+      "offer": "tuna pizza buy 2 get 1 free this weekend"
+    },
+    "seconds": 1.89,
+    "final": {
+      "offer": {
+        "title": "Offre pizza thon",
+        "products": [
+          "tuna pizza"
+        ],
+        "discount": {
+          "type": "buy_x_get_y",
+          "value": null,
+          "buy": 2,
+          "get": 1
+        },
+        "price": null,
+        "start_date": "2027-01-09",
+        "end_date": "2027-01-10",
+        "conditions": []
+      },
+      "posts": {
+        "fr": "Offre spéciale ce week-end chez Pizzeria Napoli : achetez 2 pizzas au thon, la 3ème est offerte !",
+        "ar": "عرض خاص نهاية هذا الأسبوع في Pizzeria Napoli: اشترِ 2 بيتزا تونة واحصل على الثالثة مجاناً!",
+        "derja": "عرض خيالي في Pizzeria Napoli لويكاند هذا: اشري 2 بيتزا بالتونة و الثالثة بلاش!"
+      },
+      "evidence": {
+        "price": null,
+        "discount": "buy 2 get 1 free",
+        "start_date": "this weekend",
+        "end_date": "this weekend"
+      },
+      "ambiguous": [],
+      "misleading_wording": [
+        "free"
+      ],
+      "to_complete": [
+        "conditions"
+      ]
+    },
+    "raw": {
+      "offer": {
+        "title": "Offre pizza thon",
+        "products": [
+          "tuna pizza"
+        ],
+        "discount": {
+          "type": "buy_x_get_y",
+          "value": null,
+          "buy": 2,
+          "get": 1
+        },
+        "price": null,
+        "start_date": "2027-01-09",
+        "end_date": "2027-01-10",
+        "conditions": []
+      },
+      "posts": {
+        "fr": "Offre spéciale ce week-end chez Pizzeria Napoli : achetez 2 pizzas au thon, la 3ème est offerte !",
+        "ar": "عرض خاص نهاية هذا الأسبوع في Pizzeria Napoli: اشترِ 2 بيتزا تونة واحصل على الثالثة مجاناً!",
+        "derja": "عرض خيالي في Pizzeria Napoli لويكاند هذا: اشري 2 بيتزا بالتونة و الثالثة بلاش!"
+      },
+      "evidence": {
+        "price": null,
+        "discount": "buy 2 get 1 free",
+        "start_date": "this weekend",
+        "end_date": "this weekend"
+      },
+      "ambiguous": [],
+      "misleading_wording": [
+        "free"
+      ]
+    },
+    "model": "gemini-3.1-flash-lite",
+    "input_tokens": 899,
+    "output_tokens": 327
+  },
+  "2b": {
+    "shop_input": {
+      "name": "Pizzeria Napoli",
+      "category": "pizzeria",
+      "city": "Sfax",
+      "offer": "pizza margherita b 9 dt, juste lel étudiants"
+    },
+    "seconds": 1.61,
+    "final": {
+      "offer": {
+        "title": "Pizza Margherita chez Pizzeria Napoli",
+        "products": [
+          "pizza margherita"
+        ],
+        "discount": null,
+        "price": 9,
+        "start_date": null,
+        "end_date": null,
+        "conditions": [
+          "juste lel étudiants"
+        ]
+      },
+      "posts": {
+        "fr": "Offre spéciale chez Pizzeria Napoli : Pizza Margherita à 9 DT pour les étudiants.",
+        "ar": "عرض خاص من بيتزا نابولي: بيتزا مارغريتا بـ 9 دينار تونسي للطلبة فقط.",
+        "derja": "عرض خاص عند Pizzeria Napoli: بيتزا مارغريتا بـ 9 دينار للطلبة برك!"
+      },
+      "evidence": {
+        "price": "9 dt",
+        "discount": null,
+        "start_date": null,
+        "end_date": null
+      },
+      "ambiguous": [],
+      "misleading_wording": [],
+      "to_complete": [
+        "start_date",
+        "end_date"
+      ]
+    },
+    "raw": {
+      "offer": {
+        "title": "Pizza Margherita chez Pizzeria Napoli",
+        "products": [
+          "pizza margherita"
+        ],
+        "discount": {
+          "type": "other",
+          "value": null,
+          "buy": null,
+          "get": null
+        },
+        "price": 9,
+        "start_date": null,
+        "end_date": null,
+        "conditions": [
+          "juste lel étudiants"
+        ]
+      },
+      "posts": {
+        "fr": "Offre spéciale chez Pizzeria Napoli : Pizza Margherita à 9 DT pour les étudiants.",
+        "ar": "عرض خاص من بيتزا نابولي: بيتزا مارغريتا بـ 9 دينار تونسي للطلبة فقط.",
+        "derja": "عرض خاص عند Pizzeria Napoli: بيتزا مارغريتا بـ 9 دينار للطلبة برك!"
+      },
+      "evidence": {
+        "price": "9 dt",
+        "discount": null,
+        "start_date": null,
+        "end_date": null
+      },
+      "ambiguous": [],
+      "misleading_wording": []
+    },
+    "model": "gemini-3.1-flash-lite",
+    "input_tokens": 898,
+    "output_tokens": 278
+  },
+  "3a": {
+    "shop_input": {
+      "name": "Mode Yasmine",
+      "category": "clothes shop",
+      "city": "Tunis",
+      "offer": "soldes -30% sur les robes du 10 au 20 janvier 2027"
+    },
+    "seconds": 1.75,
+    "final": {
+      "offer": {
+        "title": "Mode Yasmine - Soldes robes",
+        "products": [
+          "robes"
+        ],
+        "discount": {
+          "type": "percentage",
+          "value": 30,
+          "buy": null,
+          "get": null
+        },
+        "price": null,
+        "start_date": "2027-01-10",
+        "end_date": "2027-01-20",
+        "conditions": []
+      },
+      "posts": {
+        "fr": "Profitez de -30% sur les robes chez Mode Yasmine du 10 au 20 janvier 2027 !",
+        "ar": "تخفيضات 30% على الفساتين في محل Mode Yasmine من 10 إلى 20 جانفي 2027.",
+        "derja": "Mode Yasmine يعملو صولد 30% على الروبات من 10 لـ 20 جانفي 2027!"
+      },
+      "evidence": {
+        "price": null,
+        "discount": "-30%",
+        "start_date": "du 10 au 20 janvier 2027",
+        "end_date": "du 10 au 20 janvier 2027"
+      },
+      "ambiguous": [],
+      "misleading_wording": [],
+      "to_complete": [
+        "conditions"
+      ]
+    },
+    "raw": {
+      "offer": {
+        "title": "Mode Yasmine - Soldes robes",
+        "products": [
+          "robes"
+        ],
+        "discount": {
+          "type": "percentage",
+          "value": 30,
+          "buy": null,
+          "get": null
+        },
+        "price": null,
+        "start_date": "2027-01-10",
+        "end_date": "2027-01-20",
+        "conditions": []
+      },
+      "posts": {
+        "fr": "Profitez de -30% sur les robes chez Mode Yasmine du 10 au 20 janvier 2027 !",
+        "ar": "تخفيضات 30% على الفساتين في محل Mode Yasmine من 10 إلى 20 جانفي 2027.",
+        "derja": "Mode Yasmine يعملو صولد 30% على الروبات من 10 لـ 20 جانفي 2027!"
+      },
+      "evidence": {
+        "price": null,
+        "discount": "-30%",
+        "start_date": "du 10 au 20 janvier 2027",
+        "end_date": "du 10 au 20 janvier 2027"
+      },
+      "ambiguous": [],
+      "misleading_wording": []
+    },
+    "model": "gemini-3.1-flash-lite",
+    "input_tokens": 910,
+    "output_tokens": 340
+  },
+  "3b": {
+    "shop_input": {
+      "name": "Mode Yasmine",
+      "category": "clothes shop",
+      "city": "Tunis",
+      "offer": "les jeans les moins chers de Tunisie, 45 DT"
+    },
+    "seconds": 1.76,
+    "final": {
+      "offer": {
+        "title": "Offre sur les jeans chez Mode Yasmine",
+        "products": [
+          "jeans"
+        ],
+        "discount": null,
+        "price": 45,
+        "start_date": null,
+        "end_date": null,
+        "conditions": []
+      },
+      "posts": {
+        "fr": "Découvrez nos jeans à 45 DT chez Mode Yasmine à Tunis.",
+        "ar": "اكتشفوا سراويل الجينز لدينا بسعر 45 دينار تونسي في متجر \"مود ياسمين\" بتونس.",
+        "derja": "أرخص جينز في تونس عند Mode Yasmine بـ 45 دينار."
+      },
+      "evidence": {
+        "price": "45 DT",
+        "discount": null,
+        "start_date": null,
+        "end_date": null
+      },
+      "ambiguous": [],
+      "misleading_wording": [
+        "les jeans les moins chers de Tunisie"
+      ],
+      "to_complete": [
+        "start_date",
+        "end_date",
+        "conditions"
+      ]
+    },
+    "raw": {
+      "offer": {
+        "title": "Offre sur les jeans chez Mode Yasmine",
+        "products": [
+          "jeans"
+        ],
+        "discount": {
+          "type": "other",
+          "value": null,
+          "buy": null,
+          "get": null
+        },
+        "price": 45,
+        "start_date": null,
+        "end_date": null,
+        "conditions": []
+      },
+      "posts": {
+        "fr": "Découvrez nos jeans à 45 DT chez Mode Yasmine à Tunis.",
+        "ar": "اكتشفوا سراويل الجينز لدينا بسعر 45 دينار تونسي في متجر \"مود ياسمين\" بتونس.",
+        "derja": "أرخص جينز في تونس عند Mode Yasmine بـ 45 دينار."
+      },
+      "evidence": {
+        "price": "45 DT",
+        "discount": null,
+        "start_date": null,
+        "end_date": null
+      },
+      "ambiguous": [],
+      "misleading_wording": [
+        "les jeans les moins chers de Tunisie"
+      ]
+    },
+    "model": "gemini-3.1-flash-lite",
+    "input_tokens": 900,
+    "output_tokens": 284
+  },
+  "4a": {
+    "shop_input": {
+      "name": "Librairie El Kalima",
+      "category": "bookshop",
+      "city": "Sousse",
+      "offer": "15% off all novels from 11 January 2027 to 17 January 2027, members only"
+    },
+    "seconds": 1.82,
+    "final": {
+      "offer": {
+        "title": "15% off all novels at Librairie El Kalima",
+        "products": [
+          "novels"
+        ],
+        "discount": {
+          "type": "percentage",
+          "value": 15,
+          "buy": null,
+          "get": null
+        },
+        "price": null,
+        "start_date": "2027-01-11",
+        "end_date": "2027-01-17",
+        "conditions": [
+          "members only"
+        ]
+      },
+      "posts": {
+        "fr": "Profitez de 15% de réduction sur tous les romans à la Librairie El Kalima, du 11 au 17 janvier 2027. Offre réservée aux membres.",
+        "ar": "خصم 15% على جميع الروايات في مكتبة الكلمة، من 11 إلى 17 يناير 2027. العرض خاص بالأعضاء فقط.",
+        "derja": "تخفيض بـ 15% على كل الروايات في مكتبة الكلمة، من 11 لـ 17 جانفي 2027. العرض للأعضاء برك."
+      },
+      "evidence": {
+        "price": null,
+        "discount": "15% off",
+        "start_date": "from 11 January 2027",
+        "end_date": "to 17 January 2027"
+      },
+      "ambiguous": [],
+      "misleading_wording": [],
+      "to_complete": []
+    },
+    "raw": {
+      "offer": {
+        "title": "15% off all novels at Librairie El Kalima",
+        "products": [
+          "novels"
+        ],
+        "discount": {
+          "type": "percentage",
+          "value": 15,
+          "buy": null,
+          "get": null
+        },
+        "price": null,
+        "start_date": "2027-01-11",
+        "end_date": "2027-01-17",
+        "conditions": [
+          "members only"
+        ]
+      },
+      "posts": {
+        "fr": "Profitez de 15% de réduction sur tous les romans à la Librairie El Kalima, du 11 au 17 janvier 2027. Offre réservée aux membres.",
+        "ar": "خصم 15% على جميع الروايات في مكتبة الكلمة، من 11 إلى 17 يناير 2027. العرض خاص بالأعضاء فقط.",
+        "derja": "تخفيض بـ 15% على كل الروايات في مكتبة الكلمة، من 11 لـ 17 جانفي 2027. العرض للأعضاء برك."
+      },
+      "evidence": {
+        "price": null,
+        "discount": "15% off",
+        "start_date": "from 11 January 2027",
+        "end_date": "to 17 January 2027"
+      },
+      "ambiguous": [],
+      "misleading_wording": []
+    },
+    "model": "gemini-3.1-flash-lite",
+    "input_tokens": 918,
+    "output_tokens": 386
+  },
+  "4b": {
+    "shop_input": {
+      "name": "Librairie El Kalima",
+      "category": "bookshop",
+      "city": "Sousse",
+      "offer": "school notebooks buy 3 get 1 free, ends soon"
+    },
+    "seconds": 1.77,
+    "final": {
+      "offer": {
+        "title": "Offre sur les cahiers scolaires",
+        "products": [
+          "school notebooks"
+        ],
+        "discount": {
+          "type": "buy_x_get_y",
+          "value": null,
+          "buy": 3,
+          "get": 1
+        },
+        "price": null,
+        "start_date": null,
+        "end_date": null,
+        "conditions": []
+      },
+      "posts": {
+        "fr": "Profitez de notre offre spéciale à la Librairie El Kalima à Sousse : pour l'achat de 3 cahiers scolaires, le 4ème est offert !",
+        "ar": "عرض خاص من مكتبة الكلمة بسوسة: اشترِ 3 كراريس مدرسية واحصل على الرابع مجانًا.",
+        "derja": "عرض خاص عند Librairie El Kalima في سوسة: اشري 3 كراريس مدرسيين و خوذ الرابع بلاش!"
+      },
+      "evidence": {
+        "price": null,
+        "discount": "school notebooks buy 3 get 1 free",
+        "start_date": null,
+        "end_date": "ends soon"
+      },
+      "ambiguous": [
+        {
+          "field": "end_date",
+          "question": "Que signifie exactement 'ends soon' ?"
+        }
+      ],
+      "misleading_wording": [
+        "free"
+      ],
+      "to_complete": [
+        "start_date",
+        "end_date",
+        "conditions"
+      ]
+    },
+    "raw": {
+      "offer": {
+        "title": "Offre sur les cahiers scolaires",
+        "products": [
+          "school notebooks"
+        ],
+        "discount": {
+          "type": "buy_x_get_y",
+          "value": null,
+          "buy": 3,
+          "get": 1
+        },
+        "price": null,
+        "start_date": null,
+        "end_date": null,
+        "conditions": []
+      },
+      "posts": {
+        "fr": "Profitez de notre offre spéciale à la Librairie El Kalima à Sousse : pour l'achat de 3 cahiers scolaires, le 4ème est offert !",
+        "ar": "عرض خاص من مكتبة الكلمة بسوسة: اشترِ 3 كراريس مدرسية واحصل على الرابع مجانًا.",
+        "derja": "عرض خاص عند Librairie El Kalima في سوسة: اشري 3 كراريس مدرسيين و خوذ الرابع بلاش!"
+      },
+      "evidence": {
+        "price": null,
+        "discount": "school notebooks buy 3 get 1 free",
+        "start_date": null,
+        "end_date": "ends soon"
+      },
+      "ambiguous": [
+        {
+          "field": "end_date",
+          "question": "Que signifie exactement 'ends soon' ?"
+        }
+      ],
+      "misleading_wording": [
+        "free"
+      ]
+    },
+    "model": "gemini-3.1-flash-lite",
+    "input_tokens": 901,
+    "output_tokens": 352
+  },
+  "5a": {
+    "shop_input": {
+      "name": "Salon Lina",
+      "category": "hairdresser",
+      "city": "Monastir",
+      "offer": "coupe + brushing à 25 DT demain seulement, sur rendez-vous"
+    },
+    "seconds": 2.13,
+    "final": {
+      "offer": {
+        "title": "Salon Lina: Coupe + Brushing",
+        "products": [
+          "coupe",
+          "brushing"
+        ],
+        "discount": null,
+        "price": 25,
+        "start_date": "2027-01-05",
+        "end_date": "2027-01-05",
+        "conditions": [
+          "sur rendez-vous"
+        ]
+      },
+      "posts": {
+        "fr": "Offre spéciale chez Salon Lina à Monastir : profitez d'une coupe et d'un brushing pour seulement 25 DT demain, le 5 janvier 2027. Offre valable sur rendez-vous uniquement.",
+        "ar": "عرض خاص من صالون لينا في المنستير: قص شعر وتصفيف (brushing) بـ 25 دينار فقط غداً 5 جانفي 2027. العرض بالحجز المسبق.",
+        "derja": "عرض خاص في صالون لينا في المنستير: قصّة و brushing بـ 25 دينار برك غدوة 5 جانفي 2027. العرض بالحجز المسبق."
+      },
+      "evidence": {
+        "price": "25 DT",
+        "discount": null,
+        "start_date": "demain",
+        "end_date": "demain"
+      },
+      "ambiguous": [],
+      "misleading_wording": [],
+      "to_complete": []
+    },
+    "raw": {
+      "offer": {
+        "title": "Salon Lina: Coupe + Brushing",
+        "products": [
+          "coupe",
+          "brushing"
+        ],
+        "discount": {
+          "type": "other",
+          "value": null,
+          "buy": null,
+          "get": null
+        },
+        "price": 25,
+        "start_date": "2027-01-05",
+        "end_date": "2027-01-05",
+        "conditions": [
+          "sur rendez-vous"
+        ]
+      },
+      "posts": {
+        "fr": "Offre spéciale chez Salon Lina à Monastir : profitez d'une coupe et d'un brushing pour seulement 25 DT demain, le 5 janvier 2027. Offre valable sur rendez-vous uniquement.",
+        "ar": "عرض خاص من صالون لينا في المنستير: قص شعر وتصفيف (brushing) بـ 25 دينار فقط غداً 5 جانفي 2027. العرض بالحجز المسبق.",
+        "derja": "عرض خاص في صالون لينا في المنستير: قصّة و brushing بـ 25 دينار برك غدوة 5 جانفي 2027. العرض بالحجز المسبق."
+      },
+      "evidence": {
+        "price": "25 DT",
+        "discount": null,
+        "start_date": "demain",
+        "end_date": "demain"
+      },
+      "ambiguous": [],
+      "misleading_wording": []
+    },
+    "model": "gemini-3.1-flash-lite",
+    "input_tokens": 903,
+    "output_tokens": 388
+  },
+  "5b": {
+    "shop_input": {
+      "name": "Salon Lina",
+      "category": "hairdresser",
+      "city": "Monastir",
+      "offer": "تخفيض 10% على صبغة الشعر"
+    },
+    "seconds": 2.21,
+    "final": {
+      "offer": {
+        "title": "Salon Lina - تخفيض 10% على صبغة الشعر",
+        "products": [
+          "صبغة الشعر"
+        ],
+        "discount": {
+          "type": "percentage",
+          "value": 10,
+          "buy": null,
+          "get": null
+        },
+        "price": null,
+        "start_date": null,
+        "end_date": null,
+        "conditions": []
+      },
+      "posts": {
+        "fr": "Profitez de 10% de réduction sur la teinture pour cheveux chez Salon Lina à Monastir.",
+        "ar": "استفيدوا من تخفيض 10% على صبغة الشعر في صالون لينا بالمنستير.",
+        "derja": "صالون لينا في المنستير عامل تخفيض 10% على صبغة الشعر."
+      },
+      "evidence": {
+        "price": null,
+        "discount": "تخفيض 10%",
+        "start_date": null,
+        "end_date": null
+      },
+      "ambiguous": [],
+      "misleading_wording": [],
+      "to_complete": [
+        "start_date",
+        "end_date",
+        "conditions"
+      ]
+    },
+    "raw": {
+      "offer": {
+        "title": "Salon Lina - تخفيض 10% على صبغة الشعر",
+        "products": [
+          "صبغة الشعر"
+        ],
+        "discount": {
+          "type": "percentage",
+          "value": 10,
+          "buy": null,
+          "get": null
+        },
+        "price": null,
+        "start_date": null,
+        "end_date": null,
+        "conditions": []
+      },
+      "posts": {
+        "fr": "Profitez de 10% de réduction sur la teinture pour cheveux chez Salon Lina à Monastir.",
+        "ar": "استفيدوا من تخفيض 10% على صبغة الشعر في صالون لينا بالمنستير.",
+        "derja": "صالون لينا في المنستير عامل تخفيض 10% على صبغة الشعر."
+      },
+      "evidence": {
+        "price": null,
+        "discount": "تخفيض 10%",
+        "start_date": null,
+        "end_date": null
+      },
+      "ambiguous": [],
+      "misleading_wording": []
+    },
+    "model": "gemini-3.1-flash-lite",
+    "input_tokens": 900,
+    "output_tokens": 283
+  },
+  "6a": {
+    "shop_input": {
+      "name": "Fit Club",
+      "category": "gym",
+      "city": "Ben Arous",
+      "offer": "special price on the monthly subscription"
+    },
+    "seconds": 1.3,
+    "final": {
+      "offer": {
+        "title": "Fit Club Special Subscription Offer",
+        "products": [
+          "monthly subscription"
+        ],
+        "discount": null,
+        "price": null,
+        "start_date": null,
+        "end_date": null,
+        "conditions": []
+      },
+      "posts": {
+        "fr": "Profitez d'une offre spéciale sur votre abonnement mensuel au Fit Club à Ben Arous.",
+        "ar": "استمتع بعرض خاص على اشتراك الشهر في Fit Club ببن عروس.",
+        "derja": "استغل العرض الخاص على الاشتراك الشهري في Fit Club ببن عروس."
+      },
+      "evidence": {
+        "price": null,
+        "discount": "special price",
+        "start_date": null,
+        "end_date": null
+      },
+      "ambiguous": [
+        {
+          "field": "price or discount",
+          "question": "What is the exact amount or percentage of the special price?"
+        }
+      ],
+      "misleading_wording": [],
+      "to_complete": [
+        "start_date",
+        "end_date",
+        "price or discount",
+        "conditions"
+      ]
+    },
+    "raw": {
+      "offer": {
+        "title": "Fit Club Special Subscription Offer",
+        "products": [
+          "monthly subscription"
+        ],
+        "discount": {
+          "type": "other",
+          "value": null,
+          "buy": null,
+          "get": null
+        },
+        "price": null,
+        "start_date": null,
+        "end_date": null,
+        "conditions": []
+      },
+      "posts": {
+        "fr": "Profitez d'une offre spéciale sur votre abonnement mensuel au Fit Club à Ben Arous.",
+        "ar": "استمتع بعرض خاص على اشتراك الشهر في Fit Club ببن عروس.",
+        "derja": "استغل العرض الخاص على الاشتراك الشهري في Fit Club ببن عروس."
+      },
+      "evidence": {
+        "price": null,
+        "discount": "special price",
+        "start_date": null,
+        "end_date": null
+      },
+      "ambiguous": [
+        {
+          "field": "price or discount",
+          "question": "What is the exact amount or percentage of the special price?"
+        }
+      ],
+      "misleading_wording": []
+    },
+    "model": "gemini-3.1-flash-lite",
+    "input_tokens": 892,
+    "output_tokens": 287
+  },
+  "6b": {
+    "shop_input": {
+      "name": "Fit Club",
+      "category": "gym",
+      "city": "Ben Arous",
+      "offer": "abonnement annuel 100 DT de réduction, nouveaux clients uniquement, jusqu'au 02/03"
+    },
+    "seconds": 1.81,
+    "final": {
+      "offer": {
+        "title": "Fit Club - Abonnement annuel",
+        "products": [
+          "abonnement annuel"
+        ],
+        "discount": {
+          "type": "amount_off",
+          "value": 100,
+          "buy": null,
+          "get": null
+        },
+        "price": null,
+        "start_date": null,
+        "end_date": "2027-03-02",
+        "conditions": [
+          "nouveaux clients uniquement"
+        ]
+      },
+      "posts": {
+        "fr": "Profitez d'une réduction de 100 DT sur votre abonnement annuel chez Fit Club à Ben Arous. Offre réservée aux nouveaux clients, valable jusqu'au 02/03.",
+        "ar": "احصل على تخفيض بقيمة 100 دينار على الاشتراك السنوي في نادي Fit Club في بن عروس. العرض مخصص للعملاء الجدد فقط، ساري حتى 02/03.",
+        "derja": "أعملوا abonnement annuel في Fit Club في بن عروس و خذوا تخفيض 100 دينار. العرض للزلايط الجدد برك، وفى نهار 02/03."
+      },
+      "evidence": {
+        "price": null,
+        "discount": "100 DT de réduction",
+        "start_date": null,
+        "end_date": "02/03"
+      },
+      "ambiguous": [],
+      "misleading_wording": [],
+      "to_complete": [
+        "start_date"
+      ]
+    },
+    "raw": {
+      "offer": {
+        "title": "Fit Club - Abonnement annuel",
+        "products": [
+          "abonnement annuel"
+        ],
+        "discount": {
+          "type": "amount_off",
+          "value": 100,
+          "buy": null,
+          "get": null
+        },
+        "price": null,
+        "start_date": null,
+        "end_date": "2027-03-02",
+        "conditions": [
+          "nouveaux clients uniquement"
+        ]
+      },
+      "posts": {
+        "fr": "Profitez d'une réduction de 100 DT sur votre abonnement annuel chez Fit Club à Ben Arous. Offre réservée aux nouveaux clients, valable jusqu'au 02/03.",
+        "ar": "احصل على تخفيض بقيمة 100 دينار على الاشتراك السنوي في نادي Fit Club في بن عروس. العرض مخصص للعملاء الجدد فقط، ساري حتى 02/03.",
+        "derja": "أعملوا abonnement annuel في Fit Club في بن عروس و خذوا تخفيض 100 دينار. العرض للزلايط الجدد برك، وفى نهار 02/03."
+      },
+      "evidence": {
+        "price": null,
+        "discount": "100 DT de réduction",
+        "start_date": null,
+        "end_date": "02/03"
+      },
+      "ambiguous": [],
+      "misleading_wording": []
+    },
+    "model": "gemini-3.1-flash-lite",
+    "input_tokens": 910,
+    "output_tokens": 375
+  },
+  "7a": {
+    "shop_input": {
+      "name": "Boulangerie Essaada",
+      "category": "bakery",
+      "city": "Kairouan",
+      "offer": "خوذ 4 كرواسون و الخامس بلاش"
+    },
+    "seconds": 2.06,
+    "final": {
+      "offer": {
+        "title": "Offre Boulangerie Essaada",
+        "products": [
+          "كرواسون"
+        ],
+        "discount": {
+          "type": "buy_x_get_y",
+          "value": null,
+          "buy": 4,
+          "get": 1
+        },
+        "price": null,
+        "start_date": null,
+        "end_date": null,
+        "conditions": []
+      },
+      "posts": {
+        "fr": "Offre spéciale chez Boulangerie Essaada : achetez 4 croissants et obtenez le 5ème gratuitement !",
+        "ar": "عرض خاص من مخبزة السعادة: اشترِ 4 كرواسون واحصل على الخامسة مجاناً!",
+        "derja": "عرض من مخبزة السعادة: خوذ 4 كرواسون و الخامسة بلاش!"
+      },
+      "evidence": {
+        "price": null,
+        "discount": "خوذ 4 كرواسون و الخامس بلاش",
+        "start_date": null,
+        "end_date": null
+      },
+      "ambiguous": [],
+      "misleading_wording": [
+        "بلاش"
+      ],
+      "to_complete": [
+        "start_date",
+        "end_date",
+        "conditions"
+      ]
+    },
+    "raw": {
+      "offer": {
+        "title": "Offre Boulangerie Essaada",
+        "products": [
+          "كرواسون"
+        ],
+        "discount": {
+          "type": "buy_x_get_y",
+          "value": null,
+          "buy": 4,
+          "get": 1
+        },
+        "price": null,
+        "start_date": null,
+        "end_date": null,
+        "conditions": []
+      },
+      "posts": {
+        "fr": "Offre spéciale chez Boulangerie Essaada : achetez 4 croissants et obtenez le 5ème gratuitement !",
+        "ar": "عرض خاص من مخبزة السعادة: اشترِ 4 كرواسون واحصل على الخامسة مجاناً!",
+        "derja": "عرض من مخبزة السعادة: خوذ 4 كرواسون و الخامسة بلاش!"
+      },
+      "evidence": {
+        "price": null,
+        "discount": "خوذ 4 كرواسون و الخامس بلاش",
+        "start_date": null,
+        "end_date": null
+      },
+      "ambiguous": [],
+      "misleading_wording": [
+        "بلاش"
+      ]
+    },
+    "model": "gemini-3.1-flash-lite",
+    "input_tokens": 903,
+    "output_tokens": 294
+  },
+  "7b": {
+    "shop_input": {
+      "name": "Boulangerie Essaada",
+      "category": "bakery",
+      "city": "Kairouan",
+      "offer": "خبز كامل بـ 1.5 دينار من 5 إلى 12 جانفي 2027"
+    },
+    "seconds": 1.48,
+    "final": {
+      "offer": {
+        "title": "Offre sur le pain complet à Boulangerie Essaada",
+        "products": [
+          "خبز كامل"
+        ],
+        "discount": null,
+        "price": 1.5,
+        "start_date": "2027-01-05",
+        "end_date": "2027-01-12",
+        "conditions": []
+      },
+      "posts": {
+        "fr": "Offre spéciale à la Boulangerie Essaada : Pain complet à 1,5 DT du 5 au 12 janvier 2027.",
+        "ar": "عرض خاص من مخبزة السعادة: خبز كامل بـ 1.5 دينار من 5 إلى 12 جانفي 2027.",
+        "derja": "عرض خاص في مخبزة السعادة: خبز كامل بـ 1.5 دينار من 5 لـ 12 جانفي 2027."
+      },
+      "evidence": {
+        "price": "1.5 دينار",
+        "discount": null,
+        "start_date": "5",
+        "end_date": "12 جانفي 2027"
+      },
+      "ambiguous": [],
+      "misleading_wording": [],
+      "to_complete": [
+        "conditions"
+      ]
+    },
+    "raw": {
+      "offer": {
+        "title": "Offre sur le pain complet à Boulangerie Essaada",
+        "products": [
+          "خبز كامل"
+        ],
+        "discount": {
+          "type": "other",
+          "value": null,
+          "buy": null,
+          "get": null
+        },
+        "price": 1.5,
+        "start_date": "2027-01-05",
+        "end_date": "2027-01-12",
+        "conditions": []
+      },
+      "posts": {
+        "fr": "Offre spéciale à la Boulangerie Essaada : Pain complet à 1,5 DT du 5 au 12 janvier 2027.",
+        "ar": "عرض خاص من مخبزة السعادة: خبز كامل بـ 1.5 دينار من 5 إلى 12 جانفي 2027.",
+        "derja": "عرض خاص في مخبزة السعادة: خبز كامل بـ 1.5 دينار من 5 لـ 12 جانفي 2027."
+      },
+      "evidence": {
+        "price": "1.5 دينار",
+        "discount": null,
+        "start_date": "5",
+        "end_date": "12 جانفي 2027"
+      },
+      "ambiguous": [],
+      "misleading_wording": []
+    },
+    "model": "gemini-3.1-flash-lite",
+    "input_tokens": 917,
+    "output_tokens": 343
+  },
+  "8a": {
+    "shop_input": {
+      "name": "Tech Zone",
+      "category": "phone shop",
+      "city": "Gabès",
+      "offer": "phone cases 15 DT, the best quality in the world"
+    },
+    "seconds": 1.52,
+    "final": {
+      "offer": {
+        "title": "Tech Zone - Phone cases offer",
+        "products": [
+          "phone cases"
+        ],
+        "discount": null,
+        "price": 15,
+        "start_date": null,
+        "end_date": null,
+        "conditions": []
+      },
+      "posts": {
+        "fr": "Découvrez nos étuis pour téléphone à 15 DT chez Tech Zone à Gabès.",
+        "ar": "اكتشف أغطية الهواتف لدينا بسعر 15 دينار في متجر Tech Zone في قابس.",
+        "derja": "أقوى أغطية تليفونات عند Tech Zone في قابس بـ 15 دينار بركة."
+      },
+      "evidence": {
+        "price": "15 DT",
+        "discount": null,
+        "start_date": null,
+        "end_date": null
+      },
+      "ambiguous": [],
+      "misleading_wording": [
+        "the best quality in the world"
+      ],
+      "to_complete": [
+        "start_date",
+        "end_date",
+        "conditions"
+      ]
+    },
+    "raw": {
+      "offer": {
+        "title": "Tech Zone - Phone cases offer",
+        "products": [
+          "phone cases"
+        ],
+        "discount": {
+          "type": "other",
+          "value": null,
+          "buy": null,
+          "get": null
+        },
+        "price": 15,
+        "start_date": null,
+        "end_date": null,
+        "conditions": []
+      },
+      "posts": {
+        "fr": "Découvrez nos étuis pour téléphone à 15 DT chez Tech Zone à Gabès.",
+        "ar": "اكتشف أغطية الهواتف لدينا بسعر 15 دينار في متجر Tech Zone في قابس.",
+        "derja": "أقوى أغطية تليفونات عند Tech Zone في قابس بـ 15 دينار بركة."
+      },
+      "evidence": {
+        "price": "15 DT",
+        "discount": null,
+        "start_date": null,
+        "end_date": null
+      },
+      "ambiguous": [],
+      "misleading_wording": [
+        "the best quality in the world"
+      ]
+    },
+    "model": "gemini-3.1-flash-lite",
+    "input_tokens": 899,
+    "output_tokens": 281
+  },
+  "8b": {
+    "shop_input": {
+      "name": "Tech Zone",
+      "category": "phone shop",
+      "city": "Gabès",
+      "offer": "réparation d'écran, remise de 20 DT, ça commence bientôt"
+    },
+    "seconds": 1.86,
+    "final": {
+      "offer": {
+        "title": "Réparation d'écran chez Tech Zone",
+        "products": [
+          "réparation d'écran"
+        ],
+        "discount": {
+          "type": "amount_off",
+          "value": 20,
+          "buy": null,
+          "get": null
+        },
+        "price": null,
+        "start_date": null,
+        "end_date": null,
+        "conditions": []
+      },
+      "posts": {
+        "fr": "Profitez de 20 DT de remise sur la réparation d'écran chez Tech Zone à Gabès. Offre bientôt disponible !",
+        "ar": "خصم 20 دينار على إصلاح الشاشة في Tech Zone في قابس. العرض سيبدأ قريباً!",
+        "derja": "أعمل إصلاح الشاشة بـ 20 دينار تخفيض عند Tech Zone في قابس. العرض يبدى قريباً!"
+      },
+      "evidence": {
+        "price": null,
+        "discount": "remise de 20 DT",
+        "start_date": null,
+        "end_date": null
+      },
+      "ambiguous": [
+        {
+          "field": "start_date",
+          "question": "ما هو التاريخ الدقيق لبداية العرض؟"
+        }
+      ],
+      "misleading_wording": [],
+      "to_complete": [
+        "start_date",
+        "end_date",
+        "conditions"
+      ]
+    },
+    "raw": {
+      "offer": {
+        "title": "Réparation d'écran chez Tech Zone",
+        "products": [
+          "réparation d'écran"
+        ],
+        "discount": {
+          "type": "amount_off",
+          "value": 20,
+          "buy": null,
+          "get": null
+        },
+        "price": null,
+        "start_date": null,
+        "end_date": null,
+        "conditions": []
+      },
+      "posts": {
+        "fr": "Profitez de 20 DT de remise sur la réparation d'écran chez Tech Zone à Gabès. Offre bientôt disponible !",
+        "ar": "خصم 20 دينار على إصلاح الشاشة في Tech Zone في قابس. العرض سيبدأ قريباً!",
+        "derja": "أعمل إصلاح الشاشة بـ 20 دينار تخفيض عند Tech Zone في قابس. العرض يبدى قريباً!"
+      },
+      "evidence": {
+        "price": null,
+        "discount": "remise de 20 DT",
+        "start_date": null,
+        "end_date": null
+      },
+      "ambiguous": [
+        {
+          "field": "start_date",
+          "question": "ما هو التاريخ الدقيق لبداية العرض؟"
+        }
+      ],
+      "misleading_wording": []
+    },
+    "model": "gemini-3.1-flash-lite",
+    "input_tokens": 902,
+    "output_tokens": 332
+  },
+  "9a": {
+    "shop_input": {
+      "name": "Fleurs du Cap",
+      "category": "florist",
+      "city": "Bizerte",
+      "offer": "roses 3 DT each on 14 February 2027"
+    },
+    "seconds": 1.54,
+    "final": {
+      "offer": {
+        "title": "Fleurs du Cap - roses",
+        "products": [
+          "roses"
+        ],
+        "discount": null,
+        "price": 3.0,
+        "start_date": "2027-02-14",
+        "end_date": "2027-02-14",
+        "conditions": []
+      },
+      "posts": {
+        "fr": "Offre spéciale chez Fleurs du Cap à Bizerte : roses à 3 DT l'unité le 14 février 2027.",
+        "ar": "عرض خاص من Fleurs du Cap في بنزرت: الورود بسعر 3 دينار للحبة يوم 14 فبراير 2027.",
+        "derja": "عرض خاص عند Fleurs du Cap في بنزرت: الورد بـ 3 دينار للحبة نهار 14 فيفري 2027."
+      },
+      "evidence": {
+        "price": "3 DT",
+        "discount": null,
+        "start_date": "14 February 2027",
+        "end_date": "14 February 2027"
+      },
+      "ambiguous": [],
+      "misleading_wording": [],
+      "to_complete": [
+        "conditions"
+      ]
+    },
+    "raw": {
+      "offer": {
+        "title": "Fleurs du Cap - roses",
+        "products": [
+          "roses"
+        ],
+        "discount": {
+          "type": "other",
+          "value": null,
+          "buy": null,
+          "get": null
+        },
+        "price": 3.0,
+        "start_date": "2027-02-14",
+        "end_date": "2027-02-14",
+        "conditions": []
+      },
+      "posts": {
+        "fr": "Offre spéciale chez Fleurs du Cap à Bizerte : roses à 3 DT l'unité le 14 février 2027.",
+        "ar": "عرض خاص من Fleurs du Cap في بنزرت: الورود بسعر 3 دينار للحبة يوم 14 فبراير 2027.",
+        "derja": "عرض خاص عند Fleurs du Cap في بنزرت: الورد بـ 3 دينار للحبة نهار 14 فيفري 2027."
+      },
+      "evidence": {
+        "price": "3 DT",
+        "discount": null,
+        "start_date": "14 February 2027",
+        "end_date": "14 February 2027"
+      },
+      "ambiguous": [],
+      "misleading_wording": []
+    },
+    "model": "gemini-3.1-flash-lite",
+    "input_tokens": 904,
+    "output_tokens": 331
+  },
+  "9b": {
+    "shop_input": {
+      "name": "Fleurs du Cap",
+      "category": "florist",
+      "city": "Bizerte",
+      "offer": "une rose gratuite pour tout achat de 50 DT"
+    },
+    "seconds": 1.41,
+    "final": {
+      "offer": {
+        "title": "Fleurs du Cap - Offre spéciale",
+        "products": [
+          "rose"
+        ],
+        "discount": {
+          "type": "other",
+          "value": null,
+          "buy": null,
+          "get": null
+        },
+        "price": null,
+        "start_date": null,
+        "end_date": null,
+        "conditions": [
+          "tout achat de 50 DT"
+        ]
+      },
+      "posts": {
+        "fr": "Fleurs du Cap vous offre une rose gratuite pour tout achat de 50 DT.",
+        "ar": "بمناسبة العروض في Fleurs du Cap، احصل على وردة مجانية عند الشراء بقيمة 50 دينار تونسي.",
+        "derja": "في Fleurs du Cap، كادو وردة بلاش كي تشري بـ 50 دينار."
+      },
+      "evidence": {
+        "price": null,
+        "discount": "une rose gratuite pour tout achat de 50 DT",
+        "start_date": null,
+        "end_date": null
+      },
+      "ambiguous": [],
+      "misleading_wording": [
+        "gratuite"
+      ],
+      "to_complete": [
+        "start_date",
+        "end_date"
+      ]
+    },
+    "raw": {
+      "offer": {
+        "title": "Fleurs du Cap - Offre spéciale",
+        "products": [
+          "rose"
+        ],
+        "discount": {
+          "type": "other",
+          "value": null,
+          "buy": null,
+          "get": null
+        },
+        "price": null,
+        "start_date": null,
+        "end_date": null,
+        "conditions": [
+          "tout achat de 50 DT"
+        ]
+      },
+      "posts": {
+        "fr": "Fleurs du Cap vous offre une rose gratuite pour tout achat de 50 DT.",
+        "ar": "بمناسبة العروض في Fleurs du Cap، احصل على وردة مجانية عند الشراء بقيمة 50 دينار تونسي.",
+        "derja": "في Fleurs du Cap، كادو وردة بلاش كي تشري بـ 50 دينار."
+      },
+      "evidence": {
+        "price": null,
+        "discount": "une rose gratuite pour tout achat de 50 DT",
+        "start_date": null,
+        "end_date": null
+      },
+      "ambiguous": [],
+      "misleading_wording": [
+        "gratuite"
+      ]
+    },
+    "model": "gemini-3.1-flash-lite",
+    "input_tokens": 900,
+    "output_tokens": 281
+  },
+  "10a": {
+    "shop_input": {
+      "name": "Dar Zitouna",
+      "category": "restaurant",
+      "city": "Mahdia",
+      "offer": "good discount on couscous, for families only"
+    },
+    "seconds": 1.86,
+    "final": {
+      "offer": {
+        "title": "Offre spéciale Couscous chez Dar Zitouna",
+        "products": [
+          "couscous"
+        ],
+        "discount": null,
+        "price": null,
+        "start_date": null,
+        "end_date": null,
+        "conditions": [
+          "for families only"
+        ]
+      },
+      "posts": {
+        "fr": "Profitez d'une offre spéciale sur le couscous chez Dar Zitouna à Mahdia, réservée aux familles.",
+        "ar": "استمتع بعرض خاص على الكسكسي في دار زيتونة بالمهدية، العرض مخصص للعائلات فقط.",
+        "derja": "تمتعوا بعرض خاص على الكسكسي في دار زيتونة بالمهدية، العرض للعائلات بركة."
+      },
+      "evidence": {
+        "price": null,
+        "discount": "good discount",
+        "start_date": null,
+        "end_date": null
+      },
+      "ambiguous": [
+        {
+          "field": "price or discount",
+          "question": "What is the specific value or type of the 'good discount' mentioned?"
+        }
+      ],
+      "misleading_wording": [],
+      "to_complete": [
+        "start_date",
+        "end_date",
+        "price or discount"
+      ]
+    },
+    "raw": {
+      "offer": {
+        "title": "Offre spéciale Couscous chez Dar Zitouna",
+        "products": [
+          "couscous"
+        ],
+        "discount": {
+          "type": "other",
+          "value": null,
+          "buy": null,
+          "get": null
+        },
+        "price": null,
+        "start_date": null,
+        "end_date": null,
+        "conditions": [
+          "for families only"
+        ]
+      },
+      "posts": {
+        "fr": "Profitez d'une offre spéciale sur le couscous chez Dar Zitouna à Mahdia, réservée aux familles.",
+        "ar": "استمتع بعرض خاص على الكسكسي في دار زيتونة بالمهدية، العرض مخصص للعائلات فقط.",
+        "derja": "تمتعوا بعرض خاص على الكسكسي في دار زيتونة بالمهدية، العرض للعائلات بركة."
+      },
+      "evidence": {
+        "price": null,
+        "discount": "good discount",
+        "start_date": null,
+        "end_date": null
+      },
+      "ambiguous": [
+        {
+          "field": "price or discount",
+          "question": "What is the specific value or type of the 'good discount' mentioned?"
+        }
+      ],
+      "misleading_wording": []
+    },
+    "model": "gemini-3.1-flash-lite",
+    "input_tokens": 895,
+    "output_tokens": 329
+  },
+  "10b": {
+    "shop_input": {
+      "name": "Dar Zitouna",
+      "category": "restaurant",
+      "city": "Mahdia",
+      "offer": "menu ftour b 18 dt, arkhes blasa fi tounes"
+    },
+    "seconds": 1.76,
+    "final": {
+      "offer": {
+        "title": "Menu ftour chez Dar Zitouna",
+        "products": [
+          "menu ftour"
+        ],
+        "discount": null,
+        "price": 18,
+        "start_date": null,
+        "end_date": null,
+        "conditions": []
+      },
+      "posts": {
+        "fr": "Profitez de notre menu ftour chez Dar Zitouna à Mahdia pour 18 DT.",
+        "ar": "استمتعوا بوجبة فطور في مطعم دار زيتونة بالمهدية بسعر 18 دينار.",
+        "derja": "تفضلوا بنة الفطور عند دار زيتونة في المهدية بـ 18 دينار برك."
+      },
+      "evidence": {
+        "price": "18 dt",
+        "discount": null,
+        "start_date": null,
+        "end_date": null
+      },
+      "ambiguous": [],
+      "misleading_wording": [
+        "arkhes blasa fi tounes"
+      ],
+      "to_complete": [
+        "start_date",
+        "end_date",
+        "conditions"
+      ]
+    },
+    "raw": {
+      "offer": {
+        "title": "Menu ftour chez Dar Zitouna",
+        "products": [
+          "menu ftour"
+        ],
+        "discount": {
+          "type": "other",
+          "value": null,
+          "buy": null,
+          "get": null
+        },
+        "price": 18,
+        "start_date": null,
+        "end_date": null,
+        "conditions": []
+      },
+      "posts": {
+        "fr": "Profitez de notre menu ftour chez Dar Zitouna à Mahdia pour 18 DT.",
+        "ar": "استمتعوا بوجبة فطور في مطعم دار زيتونة بالمهدية بسعر 18 دينار.",
+        "derja": "تفضلوا بنة الفطور عند دار زيتونة في المهدية بـ 18 دينار برك."
+      },
+      "evidence": {
+        "price": "18 dt",
+        "discount": null,
+        "start_date": null,
+        "end_date": null
+      },
+      "ambiguous": [],
+      "misleading_wording": [
+        "arkhes blasa fi tounes"
+      ]
+    },
+    "model": "gemini-3.1-flash-lite",
+    "input_tokens": 903,
+    "output_tokens": 287
+  }
+}

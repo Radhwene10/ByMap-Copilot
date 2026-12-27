@@ -1,0 +1,58 @@
+[
+  {
+    "photo": "Offre Boutique Lina.png",
+    "shop": {"name": "Boutique Lina", "category": "clothes shop", "city": "Sousse"},
+    "text": "Boutique Lina Robes -30% Les moins chères de Tunisie !",
+    "expected": {"products": ["robe"], "price": null, "discount": {"type": "percentage", "value": 30, "buy": null, "get": null}, "start_date": null, "end_date": null, "conditions": []},
+    "misleading": "moins chères"
+  },
+  {
+    "photo": "Offre Burger 8dt.png",
+    "shop": {"name": "Snack Carthage", "category": "fast food", "city": "Tunis"},
+    "text": "BURGER 8 DT OFFRE VALABLE SUR PLACE UNIQUEMENT BIENTÔT TERMINÉ",
+    "expected": {"products": ["burger"], "price": 8, "discount": null, "start_date": null, "end_date": null, "conditions": ["sur place"]},
+    "misleading": null
+  },
+  {
+    "photo": "Offre Café Yasmine.png",
+    "shop": {"name": "Café Yasmine", "category": "café", "city": "Sidi Bouzid"},
+    "text": "CAFÉ YASMINE Le duo du matin Cappuccino + croissant 6,500 DT Un café crémeux, un croissant doré. Offre à savourer au Café Yasmine.",
+    "expected": {"products": ["cappuccino"], "price": 6.5, "discount": null, "start_date": null, "end_date": null, "conditions": []},
+    "misleading": null
+  },
+  {
+    "photo": "Offre French Tacos.png",
+    "shop": {"name": "Snack El Baraka", "category": "fast food", "city": "Sfax"},
+    "text": "FRENCH TACOS خوذ زوز الثالثة بلاش",
+    "expected": {"products": ["tacos"], "price": null, "discount": {"type": "buy_x_get_y", "value": null, "buy": 2, "get": 1}, "start_date": null, "end_date": null, "conditions": []},
+    "misleading": "بلاش"
+  },
+  {
+    "photo": "Offre Librairie Ibn Khaldoun.png",
+    "shop": {"name": "Librairie Ibn Khaldoun", "category": "bookshop", "city": "Tunis"},
+    "text": "LIBRAIRIE IBN KHALDOUN PROMOTION -20% sur les cahiers Jusqu'au 15 janvier 2027",
+    "expected": {"products": ["cahier"], "price": null, "discount": {"type": "percentage", "value": 20, "buy": null, "get": null}, "start_date": null, "end_date": "2027-01-15", "conditions": []},
+    "misleading": null
+  },
+  {
+    "photo": "Offre Pizza Napoli.png",
+    "shop": {"name": "Pizza Napoli", "category": "pizzeria", "city": "Sfax"},
+    "text": "PIZZA NAPOLI OFFRE SPÉCIALE Pizza thon 12 DT la pizza Du 4 au 10 janvier 2027",
+    "expected": {"products": ["pizza thon"], "price": 12, "discount": null, "start_date": "2027-01-04", "end_date": "2027-01-10", "conditions": []},
+    "misleading": null
+  },
+  {
+    "photo": "Special Offer.png",
+    "shop": {"name": "Épicerie du Coin", "category": "grocery", "city": "Kairouan"},
+    "text": "SPECIAL OFFER BUY 2 GET 1 FREE 1 + 2 = FREE Mix and match. Limited time only.",
+    "expected": {"products": [], "price": null, "discount": {"type": "buy_x_get_y", "value": null, "buy": 2, "get": 1}, "start_date": null, "end_date": null, "conditions": ["mix and match"]},
+    "misleading": "free"
+  },
+  {
+    "photo": "عرض مطعم الواحة.png",
+    "shop": {"name": "مطعم الواحة", "category": "restaurant", "city": "Tozeur"},
+    "text": "مطعم الواحة عرض خاص كسكسي 9 د من 5 إلى 12 جانفي 2027",
+    "expected": {"products": ["كسكسي"], "price": 9, "discount": null, "start_date": "2027-01-05", "end_date": "2027-01-12", "conditions": []},
+    "misleading": null
+  }
+]

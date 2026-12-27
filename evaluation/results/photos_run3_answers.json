@@ -1,0 +1,613 @@
+{
+  "Offre Boutique Lina.png": {
+    "text": "Boutique Lina Robes -30% Les moins chères de Tunisie !",
+    "final": {
+      "offer": {
+        "title": "Boutique Lina Robes",
+        "products": [
+          "Robes"
+        ],
+        "discount": {
+          "type": "percentage",
+          "value": 30,
+          "buy": null,
+          "get": null
+        },
+        "price": null,
+        "start_date": null,
+        "end_date": null,
+        "conditions": []
+      },
+      "posts": {
+        "fr": "Profitez de -30% sur les robes chez Boutique Lina à Sousse.",
+        "ar": "تخفيض 30% على الفساتين في Boutique Lina بسوسة.",
+        "derja": "عندكم تخفيض 30% على الروبات في Boutique Lina في سوسة."
+      },
+      "evidence": {
+        "price": null,
+        "discount": "-30%",
+        "start_date": null,
+        "end_date": null
+      },
+      "ambiguous": [],
+      "misleading_wording": [
+        "Les moins chères de Tunisie !"
+      ],
+      "to_complete": [
+        "start_date",
+        "end_date",
+        "conditions"
+      ]
+    },
+    "seconds": 4.17,
+    "raw": {
+      "offer": {
+        "title": "Boutique Lina Robes",
+        "products": [
+          "Robes"
+        ],
+        "discount": {
+          "type": "percentage",
+          "value": 30,
+          "buy": null,
+          "get": null
+        },
+        "price": null,
+        "start_date": null,
+        "end_date": null,
+        "conditions": []
+      },
+      "posts": {
+        "fr": "Profitez de -30% sur les robes chez Boutique Lina à Sousse.",
+        "ar": "تخفيض 30% على الفساتين في Boutique Lina بسوسة.",
+        "derja": "عندكم تخفيض 30% على الروبات في Boutique Lina في سوسة."
+      },
+      "evidence": {
+        "price": null,
+        "discount": "-30%",
+        "start_date": null,
+        "end_date": null
+      },
+      "ambiguous": [],
+      "misleading_wording": [
+        "Les moins chères de Tunisie !"
+      ]
+    },
+    "model": "gemini-3.1-flash-lite",
+    "input_tokens": 2033,
+    "output_tokens": 286
+  },
+  "Offre Burger 8dt.png": {
+    "text": "BURGER 8 DT OFFRE VALABLE SUR PLACE UNIQUEMENT BIENTÔT TERMINÉ",
+    "final": {
+      "offer": {
+        "title": "Snack Carthage Burger Offer",
+        "products": [
+          "BURGER"
+        ],
+        "discount": null,
+        "price": 8,
+        "start_date": null,
+        "end_date": null,
+        "conditions": [
+          "SUR PLACE UNIQUEMENT"
+        ]
+      },
+      "posts": {
+        "fr": "Profitez de notre burger à 8 DT chez Snack Carthage. Offre valable sur place uniquement.",
+        "ar": "استمتعوا بالبرجر بسعر 8 دينار في سناك قرطاج. العرض صالح للأكل في المحل فقط.",
+        "derja": "كليو برجر بـ 8 دينار في سناك قرطاج، العرض صالح للاستهلاك على عين المكان فقط."
+      },
+      "evidence": {
+        "price": "8 DT",
+        "discount": null,
+        "start_date": null,
+        "end_date": "BIENTÔT TERMINÉ"
+      },
+      "ambiguous": [
+        {
+          "field": "end_date",
+          "question": "Que signifie exactement 'BIENTÔT TERMINÉ' ?"
+        }
+      ],
+      "misleading_wording": [],
+      "to_complete": [
+        "start_date",
+        "end_date"
+      ]
+    },
+    "seconds": 29.4,
+    "raw": {
+      "offer": {
+        "title": "Snack Carthage Burger Offer",
+        "products": [
+          "BURGER"
+        ],
+        "discount": {
+          "type": "other",
+          "value": null,
+          "buy": null,
+          "get": null
+        },
+        "price": 8,
+        "start_date": null,
+        "end_date": null,
+        "conditions": [
+          "SUR PLACE UNIQUEMENT"
+        ]
+      },
+      "posts": {
+        "fr": "Profitez de notre burger à 8 DT chez Snack Carthage. Offre valable sur place uniquement.",
+        "ar": "استمتعوا بالبرجر بسعر 8 دينار في سناك قرطاج. العرض صالح للأكل في المحل فقط.",
+        "derja": "كليو برجر بـ 8 دينار في سناك قرطاج، العرض صالح للاستهلاك على عين المكان فقط."
+      },
+      "evidence": {
+        "price": "8 DT",
+        "discount": null,
+        "start_date": null,
+        "end_date": "BIENTÔT TERMINÉ"
+      },
+      "ambiguous": [
+        {
+          "field": "end_date",
+          "question": "Que signifie exactement 'BIENTÔT TERMINÉ' ?"
+        }
+      ],
+      "misleading_wording": []
+    },
+    "model": "gemini-3.1-flash-lite",
+    "input_tokens": 2035,
+    "output_tokens": 351
+  },
+  "Offre Café Yasmine.png": {
+    "text": "CAFÉ YASMINE Le duo du matin Cappuccino + croissant 6,500 DT Un café crémeux, un croissant doré. Offre à savourer au Café Yasmine.",
+    "final": {
+      "offer": {
+        "title": "Le duo du matin",
+        "products": [
+          "Cappuccino",
+          "croissant"
+        ],
+        "discount": null,
+        "price": 6.5,
+        "start_date": null,
+        "end_date": null,
+        "conditions": []
+      },
+      "posts": {
+        "fr": "Profitez de notre offre Le duo du matin au Café Yasmine : un Cappuccino et un croissant pour seulement 6,500 DT.",
+        "ar": "استمتع بعرض \"Le duo du matin\" في مقهى ياسمين: كابتشينو وكرواسان بـ 6,500 د.ت فقط.",
+        "derja": "تمتع بـ \"Le duo du matin\" في مقهى ياسمين: كابتشينو وكرواسان بـ 6,500 مليم بركة."
+      },
+      "evidence": {
+        "price": "6,500 DT",
+        "discount": null,
+        "start_date": null,
+        "end_date": null
+      },
+      "ambiguous": [],
+      "misleading_wording": [],
+      "to_complete": [
+        "start_date",
+        "end_date",
+        "conditions"
+      ]
+    },
+    "seconds": 50.52,
+    "raw": {
+      "offer": {
+        "title": "Le duo du matin",
+        "products": [
+          "Cappuccino",
+          "croissant"
+        ],
+        "discount": {
+          "type": "other",
+          "value": null,
+          "buy": null,
+          "get": null
+        },
+        "price": 6.5,
+        "start_date": null,
+        "end_date": null,
+        "conditions": []
+      },
+      "posts": {
+        "fr": "Profitez de notre offre Le duo du matin au Café Yasmine : un Cappuccino et un croissant pour seulement 6,500 DT.",
+        "ar": "استمتع بعرض \"Le duo du matin\" في مقهى ياسمين: كابتشينو وكرواسان بـ 6,500 د.ت فقط.",
+        "derja": "تمتع بـ \"Le duo du matin\" في مقهى ياسمين: كابتشينو وكرواسان بـ 6,500 مليم بركة."
+      },
+      "evidence": {
+        "price": "6,500 DT",
+        "discount": null,
+        "start_date": null,
+        "end_date": null
+      },
+      "ambiguous": [],
+      "misleading_wording": []
+    },
+    "model": "gemini-3.1-flash-lite",
+    "input_tokens": 2078,
+    "output_tokens": 363
+  },
+  "Offre French Tacos.png": {
+    "text": "FRENCH TACOS خوذ زوج الثالثة بلاش",
+    "final": {
+      "offer": {
+        "title": "FRENCH TACOS",
+        "products": [
+          "FRENCH TACOS"
+        ],
+        "discount": {
+          "type": "buy_x_get_y",
+          "value": null,
+          "buy": 2,
+          "get": 1
+        },
+        "price": null,
+        "start_date": null,
+        "end_date": null,
+        "conditions": []
+      },
+      "posts": {
+        "fr": "Offre spéciale chez Snack El Baraka : Achetez deux French Tacos, le troisième est offert !",
+        "ar": "عرض خاص من Snack El Baraka: اشتري 2 فرنش تاكوس واحصل على الثالث مجاناً.",
+        "derja": "عرض من عند Snack El Baraka: خوذ 2 فرنش تاكوس والثالث بلاش!"
+      },
+      "evidence": {
+        "price": null,
+        "discount": "خوذ زوج الثالثة بلاش",
+        "start_date": null,
+        "end_date": null
+      },
+      "ambiguous": [],
+      "misleading_wording": [],
+      "to_complete": [
+        "start_date",
+        "end_date",
+        "conditions"
+      ]
+    },
+    "seconds": 2.76,
+    "raw": {
+      "offer": {
+        "title": "FRENCH TACOS",
+        "products": [
+          "FRENCH TACOS"
+        ],
+        "discount": {
+          "type": "buy_x_get_y",
+          "value": null,
+          "buy": 2,
+          "get": 1
+        },
+        "price": null,
+        "start_date": null,
+        "end_date": null,
+        "conditions": []
+      },
+      "posts": {
+        "fr": "Offre spéciale chez Snack El Baraka : Achetez deux French Tacos, le troisième est offert !",
+        "ar": "عرض خاص من Snack El Baraka: اشتري 2 فرنش تاكوس واحصل على الثالث مجاناً.",
+        "derja": "عرض من عند Snack El Baraka: خوذ 2 فرنش تاكوس والثالث بلاش!"
+      },
+      "evidence": {
+        "price": null,
+        "discount": "خوذ زوج الثالثة بلاش",
+        "start_date": null,
+        "end_date": null
+      },
+      "ambiguous": [],
+      "misleading_wording": []
+    },
+    "model": "gemini-3.1-flash-lite",
+    "input_tokens": 2028,
+    "output_tokens": 290
+  },
+  "Offre Librairie Ibn Khaldoun.png": {
+    "text": "LIBRAIRIE IBN KHALDOUN PROMOTION -20% sur les cahiers Jusqu'au 15 janvier 2027",
+    "final": {
+      "offer": {
+        "title": "LIBRAIRIE IBN KHALDOUN PROMOTION",
+        "products": [
+          "cahiers"
+        ],
+        "discount": {
+          "type": "percentage",
+          "value": 20,
+          "buy": null,
+          "get": null
+        },
+        "price": null,
+        "start_date": null,
+        "end_date": "2027-01-15",
+        "conditions": []
+      },
+      "posts": {
+        "fr": "Promotion à la Librairie Ibn Khaldoun : profitez de -20% sur les cahiers jusqu'au 15 janvier 2027.",
+        "ar": "عرض خاص من مكتبة ابن خلدون: تخفيض بـ 20% على الكراريس حتى 15 جانفي 2027.",
+        "derja": "بروموسيون في مكتبة ابن خلدون: -20% على الكراسات، العرض متوفر حتى 15 جانفي 2027."
+      },
+      "evidence": {
+        "price": null,
+        "discount": "-20%",
+        "start_date": null,
+        "end_date": "15 janvier 2027"
+      },
+      "ambiguous": [],
+      "misleading_wording": [],
+      "to_complete": [
+        "start_date",
+        "conditions"
+      ]
+    },
+    "seconds": 4.02,
+    "raw": {
+      "offer": {
+        "title": "LIBRAIRIE IBN KHALDOUN PROMOTION",
+        "products": [
+          "cahiers"
+        ],
+        "discount": {
+          "type": "percentage",
+          "value": 20,
+          "buy": null,
+          "get": null
+        },
+        "price": null,
+        "start_date": null,
+        "end_date": "2027-01-15",
+        "conditions": []
+      },
+      "posts": {
+        "fr": "Promotion à la Librairie Ibn Khaldoun : profitez de -20% sur les cahiers jusqu'au 15 janvier 2027.",
+        "ar": "عرض خاص من مكتبة ابن خلدون: تخفيض بـ 20% على الكراريس حتى 15 جانفي 2027.",
+        "derja": "بروموسيون في مكتبة ابن خلدون: -20% على الكراسات، العرض متوفر حتى 15 جانفي 2027."
+      },
+      "evidence": {
+        "price": null,
+        "discount": "-20%",
+        "start_date": null,
+        "end_date": "15 janvier 2027"
+      },
+      "ambiguous": [],
+      "misleading_wording": []
+    },
+    "model": "gemini-3.1-flash-lite",
+    "input_tokens": 2070,
+    "output_tokens": 368
+  },
+  "Offre Pizza Napoli.png": {
+    "text": "PIZZA NAPOLI OFFRE SPÉCIALE Pizza thon 12 DT la pizza Du 4 au 10 janvier 2027",
+    "final": {
+      "offer": {
+        "title": "PIZZA NAPOLI OFFRE SPÉCIALE",
+        "products": [
+          "Pizza thon"
+        ],
+        "discount": null,
+        "price": 12,
+        "start_date": "2027-01-04",
+        "end_date": "2027-01-10",
+        "conditions": []
+      },
+      "posts": {
+        "fr": "Offre spéciale chez Pizza Napoli : Pizza thon à 12 DT du 4 au 10 janvier 2027.",
+        "ar": "عرض خاص من بيتزا نابولي: بيتزا تونة بـ 12 دينار من 4 إلى 10 جانفي 2027.",
+        "derja": "عرض خاص عند Pizza Napoli: بيتزا تونة بـ 12 د من 4 لـ 10 جانفي 2027."
+      },
+      "evidence": {
+        "price": "12 DT",
+        "discount": null,
+        "start_date": "Du 4 au 10 janvier 2027",
+        "end_date": "Du 4 au 10 janvier 2027"
+      },
+      "ambiguous": [],
+      "misleading_wording": [
+        "OFFRE SPÉCIALE"
+      ],
+      "to_complete": [
+        "conditions"
+      ]
+    },
+    "seconds": 4.67,
+    "raw": {
+      "offer": {
+        "title": "PIZZA NAPOLI OFFRE SPÉCIALE",
+        "products": [
+          "Pizza thon"
+        ],
+        "discount": {
+          "type": "other",
+          "value": null,
+          "buy": null,
+          "get": null
+        },
+        "price": 12,
+        "start_date": "2027-01-04",
+        "end_date": "2027-01-10",
+        "conditions": []
+      },
+      "posts": {
+        "fr": "Offre spéciale chez Pizza Napoli : Pizza thon à 12 DT du 4 au 10 janvier 2027.",
+        "ar": "عرض خاص من بيتزا نابولي: بيتزا تونة بـ 12 دينار من 4 إلى 10 جانفي 2027.",
+        "derja": "عرض خاص عند Pizza Napoli: بيتزا تونة بـ 12 د من 4 لـ 10 جانفي 2027."
+      },
+      "evidence": {
+        "price": "12 DT",
+        "discount": null,
+        "start_date": "Du 4 au 10 janvier 2027",
+        "end_date": "Du 4 au 10 janvier 2027"
+      },
+      "ambiguous": [],
+      "misleading_wording": [
+        "OFFRE SPÉCIALE"
+      ]
+    },
+    "model": "gemini-3.1-flash-lite",
+    "input_tokens": 2066,
+    "output_tokens": 397
+  },
+  "Special Offer.png": {
+    "text": "SPECIAL OFFER BUY 2 GET 1 FREE 1 + 2 = FREE Mix and match. Limited time only.",
+    "final": {
+      "offer": {
+        "title": "SPECIAL OFFER BUY 2 GET 1 FREE",
+        "products": [],
+        "discount": {
+          "type": "buy_x_get_y",
+          "value": null,
+          "buy": 2,
+          "get": 1
+        },
+        "price": null,
+        "start_date": null,
+        "end_date": null,
+        "conditions": [
+          "Mix and match",
+          "Limited time only"
+        ]
+      },
+      "posts": {
+        "fr": "Offre spéciale à l'Épicerie du Coin : achetez 2 produits, le 3ème est offert ! Offre valable sur une sélection de produits pour une durée limitée.",
+        "ar": "عرض خاص في Épicerie du Coin: اشترِ منتجين واحصل على الثالث مجاناً! العرض سارٍ لفترة محدودة.",
+        "derja": "عرض خاص في Épicerie du Coin: اشري 2 و خوذ 3 بلاش! العرض موجود لفترة محدودة."
+      },
+      "evidence": {
+        "price": null,
+        "discount": "BUY 2 GET 1 FREE",
+        "start_date": null,
+        "end_date": null
+      },
+      "ambiguous": [
+        {
+          "field": "products",
+          "question": "ما هي المنتجات المشمولة في العرض؟"
+        }
+      ],
+      "misleading_wording": [
+        "FREE"
+      ],
+      "to_complete": [
+        "products",
+        "start_date",
+        "end_date"
+      ]
+    },
+    "seconds": 2.96,
+    "raw": {
+      "offer": {
+        "title": "SPECIAL OFFER BUY 2 GET 1 FREE",
+        "products": [],
+        "discount": {
+          "type": "buy_x_get_y",
+          "value": null,
+          "buy": 2,
+          "get": 1
+        },
+        "price": null,
+        "start_date": null,
+        "end_date": null,
+        "conditions": [
+          "Mix and match",
+          "Limited time only"
+        ]
+      },
+      "posts": {
+        "fr": "Offre spéciale à l'Épicerie du Coin : achetez 2 produits, le 3ème est offert ! Offre valable sur une sélection de produits pour une durée limitée.",
+        "ar": "عرض خاص في Épicerie du Coin: اشترِ منتجين واحصل على الثالث مجاناً! العرض سارٍ لفترة محدودة.",
+        "derja": "عرض خاص في Épicerie du Coin: اشري 2 و خوذ 3 بلاش! العرض موجود لفترة محدودة."
+      },
+      "evidence": {
+        "price": null,
+        "discount": "BUY 2 GET 1 FREE",
+        "start_date": null,
+        "end_date": null
+      },
+      "ambiguous": [
+        {
+          "field": "products",
+          "question": "ما هي المنتجات المشمولة في العرض؟"
+        }
+      ],
+      "misleading_wording": [
+        "FREE"
+      ]
+    },
+    "model": "gemini-3.1-flash-lite",
+    "input_tokens": 2042,
+    "output_tokens": 388
+  },
+  "عرض مطعم الواحة.png": {
+    "text": "مطعم الواحة عرض خاص كسكسي ٩ د من 5 إلى 12 جانفي 2027",
+    "final": {
+      "offer": {
+        "title": "عرض خاص من مطعم الواحة",
+        "products": [
+          "كسكسي"
+        ],
+        "discount": {
+          "type": "other",
+          "value": null,
+          "buy": null,
+          "get": null
+        },
+        "price": null,
+        "start_date": "2027-01-05",
+        "end_date": "2027-01-12",
+        "conditions": []
+      },
+      "posts": {
+        "fr": "Offre spéciale au restaurant Al Waha : Couscous à 9 DT du 5 au 12 janvier 2027.",
+        "ar": "عرض خاص من مطعم الواحة: كسكسي بـ 9 دنانير من 5 إلى 12 جانفي 2027.",
+        "derja": "عرض خاص في مطعم الواحة، كسكسي بـ 9 د من 5 لـ 12 جانفي 2027."
+      },
+      "evidence": {
+        "price": "9 د",
+        "discount": "عرض خاص",
+        "start_date": "من 5",
+        "end_date": "إلى 12 جانفي 2027"
+      },
+      "ambiguous": [],
+      "misleading_wording": [],
+      "to_complete": [
+        "conditions"
+      ]
+    },
+    "seconds": 3.89,
+    "raw": {
+      "offer": {
+        "title": "عرض خاص من مطعم الواحة",
+        "products": [
+          "كسكسي"
+        ],
+        "discount": {
+          "type": "other",
+          "value": null,
+          "buy": null,
+          "get": null
+        },
+        "price": 9,
+        "start_date": "2027-01-05",
+        "end_date": "2027-01-12",
+        "conditions": []
+      },
+      "posts": {
+        "fr": "Offre spéciale au restaurant Al Waha : Couscous à 9 DT du 5 au 12 janvier 2027.",
+        "ar": "عرض خاص من مطعم الواحة: كسكسي بـ 9 دنانير من 5 إلى 12 جانفي 2027.",
+        "derja": "عرض خاص في مطعم الواحة، كسكسي بـ 9 د من 5 لـ 12 جانفي 2027."
+      },
+      "evidence": {
+        "price": "9 د",
+        "discount": "عرض خاص",
+        "start_date": "من 5",
+        "end_date": "إلى 12 جانفي 2027"
+      },
+      "ambiguous": [],
+      "misleading_wording": []
+    },
+    "model": "gemini-3.1-flash-lite",
+    "input_tokens": 2061,
+    "output_tokens": 359
+  }
+}

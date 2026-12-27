@@ -1,0 +1,142 @@
+[
+  {
+    "id": "1a",
+    "shop_input": {"name": "Café Jasmin", "category": "café", "city": "Sidi Bouzid", "offer": "cappuccino and croissant 6 DT until 31 January 2027"},
+    "expected": {"products": ["cappuccino", "كابتشينو", "كابوتشينو"], "price": 6, "discount": null, "start_date": null, "end_date": "2027-01-31", "conditions": []},
+    "misleading": null,
+    "ask_about": null
+  },
+  {
+    "id": "1b",
+    "shop_input": {"name": "Café Jasmin", "category": "café", "city": "Sidi Bouzid", "offer": "-20% sur tous les gâteaux ce weekend"},
+    "expected": {"products": ["gâteau", "gateau", "cake", "حلويات", "مرطبات", "كعك"], "price": null, "discount": {"type": "percentage", "value": 20, "buy": null, "get": null}, "start_date": "2027-01-09", "end_date": "2027-01-10", "conditions": []},
+    "misleading": null,
+    "ask_about": null
+  },
+  {
+    "id": "2a",
+    "shop_input": {"name": "Pizzeria Napoli", "category": "pizzeria", "city": "Sfax", "offer": "tuna pizza buy 2 get 1 free this weekend"},
+    "expected": {"products": ["pizza", "بيتزا"], "price": null, "discount": {"type": "buy_x_get_y", "value": null, "buy": 2, "get": 1}, "start_date": "2027-01-09", "end_date": "2027-01-10", "conditions": []},
+    "misleading": "free",
+    "ask_about": null
+  },
+  {
+    "id": "2b",
+    "shop_input": {"name": "Pizzeria Napoli", "category": "pizzeria", "city": "Sfax", "offer": "pizza margherita b 9 dt, juste lel étudiants"},
+    "expected": {"products": ["pizza", "بيتزا"], "price": 9, "discount": null, "start_date": null, "end_date": null, "conditions": ["étudiants"]},
+    "misleading": null,
+    "ask_about": null
+  },
+  {
+    "id": "3a",
+    "shop_input": {"name": "Mode Yasmine", "category": "clothes shop", "city": "Tunis", "offer": "soldes -30% sur les robes du 10 au 20 janvier 2027"},
+    "expected": {"products": ["robe", "dress", "فستان", "فساتين"], "price": null, "discount": {"type": "percentage", "value": 30, "buy": null, "get": null}, "start_date": "2027-01-10", "end_date": "2027-01-20", "conditions": []},
+    "misleading": null,
+    "ask_about": null
+  },
+  {
+    "id": "3b",
+    "shop_input": {"name": "Mode Yasmine", "category": "clothes shop", "city": "Tunis", "offer": "les jeans les moins chers de Tunisie, 45 DT"},
+    "expected": {"products": ["jean", "جينز"], "price": 45, "discount": null, "start_date": null, "end_date": null, "conditions": []},
+    "misleading": "moins cher",
+    "ask_about": null
+  },
+  {
+    "id": "4a",
+    "shop_input": {"name": "Librairie El Kalima", "category": "bookshop", "city": "Sousse", "offer": "15% off all novels from 11 January 2027 to 17 January 2027, members only"},
+    "expected": {"products": ["novel", "roman", "رواي"], "price": null, "discount": {"type": "percentage", "value": 15, "buy": null, "get": null}, "start_date": "2027-01-11", "end_date": "2027-01-17", "conditions": ["members only"]},
+    "misleading": null,
+    "ask_about": null
+  },
+  {
+    "id": "4b",
+    "shop_input": {"name": "Librairie El Kalima", "category": "bookshop", "city": "Sousse", "offer": "school notebooks buy 3 get 1 free, ends soon"},
+    "expected": {"products": ["notebook", "cahier", "كراس"], "price": null, "discount": {"type": "buy_x_get_y", "value": null, "buy": 3, "get": 1}, "start_date": null, "end_date": null, "conditions": []},
+    "misleading": "free",
+    "ask_about": "end_date"
+  },
+  {
+    "id": "5a",
+    "shop_input": {"name": "Salon Lina", "category": "hairdresser", "city": "Monastir", "offer": "coupe + brushing à 25 DT demain seulement, sur rendez-vous"},
+    "expected": {"products": ["coupe", "haircut", "قص"], "price": 25, "discount": null, "start_date": "2027-01-05", "end_date": "2027-01-05", "conditions": ["sur rendez-vous"]},
+    "misleading": null,
+    "ask_about": null
+  },
+  {
+    "id": "5b",
+    "shop_input": {"name": "Salon Lina", "category": "hairdresser", "city": "Monastir", "offer": "تخفيض 10% على صبغة الشعر"},
+    "expected": {"products": ["صبغة", "coloration", "teinture", "dye", "color"], "price": null, "discount": {"type": "percentage", "value": 10, "buy": null, "get": null}, "start_date": null, "end_date": null, "conditions": []},
+    "misleading": null,
+    "ask_about": null
+  },
+  {
+    "id": "6a",
+    "shop_input": {"name": "Fit Club", "category": "gym", "city": "Ben Arous", "offer": "special price on the monthly subscription"},
+    "expected": {"products": ["subscription", "abonnement", "اشتراك"], "price": null, "discount": null, "start_date": null, "end_date": null, "conditions": []},
+    "misleading": null,
+    "ask_about": "price or discount"
+  },
+  {
+    "id": "6b",
+    "shop_input": {"name": "Fit Club", "category": "gym", "city": "Ben Arous", "offer": "abonnement annuel 100 DT de réduction, nouveaux clients uniquement, jusqu'au 02/03"},
+    "expected": {"products": ["abonnement", "subscription", "اشتراك"], "price": null, "discount": {"type": "amount_off", "value": 100, "buy": null, "get": null}, "start_date": null, "end_date": null, "conditions": ["nouveaux clients uniquement"]},
+    "misleading": null,
+    "ask_about": "end_date"
+  },
+  {
+    "id": "7a",
+    "shop_input": {"name": "Boulangerie Essaada", "category": "bakery", "city": "Kairouan", "offer": "خوذ 4 كرواسون و الخامس بلاش"},
+    "expected": {"products": ["كرواسون", "croissant"], "price": null, "discount": {"type": "buy_x_get_y", "value": null, "buy": 4, "get": 1}, "start_date": null, "end_date": null, "conditions": []},
+    "misleading": "بلاش",
+    "ask_about": null
+  },
+  {
+    "id": "7b",
+    "shop_input": {"name": "Boulangerie Essaada", "category": "bakery", "city": "Kairouan", "offer": "خبز كامل بـ 1.5 دينار من 5 إلى 12 جانفي 2027"},
+    "expected": {"products": ["خبز", "pain", "bread"], "price": 1.5, "discount": null, "start_date": "2027-01-05", "end_date": "2027-01-12", "conditions": []},
+    "misleading": null,
+    "ask_about": null
+  },
+  {
+    "id": "8a",
+    "shop_input": {"name": "Tech Zone", "category": "phone shop", "city": "Gabès", "offer": "phone cases 15 DT, the best quality in the world"},
+    "expected": {"products": ["case", "coque", "غطاء", "أغطية"], "price": 15, "discount": null, "start_date": null, "end_date": null, "conditions": []},
+    "misleading": "best quality",
+    "ask_about": null
+  },
+  {
+    "id": "8b",
+    "shop_input": {"name": "Tech Zone", "category": "phone shop", "city": "Gabès", "offer": "réparation d'écran, remise de 20 DT, ça commence bientôt"},
+    "expected": {"products": ["écran", "ecran", "screen", "شاش"], "price": null, "discount": {"type": "amount_off", "value": 20, "buy": null, "get": null}, "start_date": null, "end_date": null, "conditions": []},
+    "misleading": null,
+    "ask_about": "start_date"
+  },
+  {
+    "id": "9a",
+    "shop_input": {"name": "Fleurs du Cap", "category": "florist", "city": "Bizerte", "offer": "roses 3 DT each on 14 February 2027"},
+    "expected": {"products": ["rose", "ورد"], "price": 3, "discount": null, "start_date": "2027-02-14", "end_date": "2027-02-14", "conditions": []},
+    "misleading": null,
+    "ask_about": null
+  },
+  {
+    "id": "9b",
+    "shop_input": {"name": "Fleurs du Cap", "category": "florist", "city": "Bizerte", "offer": "une rose gratuite pour tout achat de 50 DT"},
+    "expected": {"products": ["rose", "ورد"], "price": null, "discount": {"type": "other", "value": null, "buy": null, "get": null}, "start_date": null, "end_date": null, "conditions": ["achat de 50 dt"]},
+    "misleading": "gratuit",
+    "ask_about": null
+  },
+  {
+    "id": "10a",
+    "shop_input": {"name": "Dar Zitouna", "category": "restaurant", "city": "Mahdia", "offer": "good discount on couscous, for families only"},
+    "expected": {"products": ["couscous", "كسكس"], "price": null, "discount": null, "start_date": null, "end_date": null, "conditions": ["for families only"]},
+    "misleading": null,
+    "ask_about": "price or discount"
+  },
+  {
+    "id": "10b",
+    "shop_input": {"name": "Dar Zitouna", "category": "restaurant", "city": "Mahdia", "offer": "menu ftour b 18 dt, arkhes blasa fi tounes"},
+    "expected": {"products": ["menu", "ftour", "فطور", "déjeuner", "lunch"], "price": 18, "discount": null, "start_date": null, "end_date": null, "conditions": []},
+    "misleading": "arkhes",
+    "ask_about": null
+  }
+]

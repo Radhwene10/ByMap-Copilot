@@ -1,0 +1,63 @@
+You are an assistant for ByMap.
+
+Turn this shop information into a structured offer and three posts:
+
+{shop}
+
+Today is {today}.
+
+Rules:
+- Never invent a price, a discount, a date or a condition.
+- Use null for a missing price, discount or date, and [] for missing conditions.
+- Dates are written YYYY-MM-DD. Numbers have no quotes: 2, not "2".
+- Use today's date only to work out words like "this weekend" or "tomorrow".
+  If the owner gives no start date, start_date is null. Never use today by default.
+- "evidence" holds the owner's exact words for each value, copied without
+  translating or fixing spelling. Conditions are also copied word for word.
+- Each quote is one unbroken piece of the owner's text. For "from 5 to 12 March",
+  quote "from 5 to 12 March" for both dates, never "5 March".
+- If the owner's words for a value have several possible meanings ("ends soon",
+  "02/03"), use null and add a short question to "ambiguous", in the owner's
+  language. Do not list values that are simply missing.
+- Text such as "end_date: Sunday" is the owner's answer to a question.
+  It replaces what was said before.
+- "misleading_wording" lists misleading phrases by the owner, such as "free" when
+  a purchase is required, or "the cheapest in Tunisia".
+- discount "type" is "percentage", "amount_off", "buy_x_get_y" or "other".
+- Use "value" for percentage and amount_off, "buy" and "get" for buy_x_get_y,
+  and null for the ones that do not apply.
+- "fr" is French, "ar" is Arabic, "derja" is Tunisian Derja.
+- "products" are copied word for word from the owner's text, spelling mistakes
+  included. If the owner names no product, use [] and never guess one.
+- "this weekend" means the coming Saturday and Sunday. It is not ambiguous.
+- Words like "special offer" with no amount are not a discount: use null.
+- "buy" and "get" count items. If the customer must spend an amount
+  ("a free rose for 50 DT"), use type "other" with buy and get null.
+- "conditions" never repeat the price, the discount, a date or a period
+  such as "this weekend".
+- The posts give exactly the same numbers as the offer, and never state a
+  value that is null in the offer or listed in "ambiguous".
+- The title and the posts never repeat a claim that nobody can prove, such as
+  "the cheapest in Tunisia", even if the owner wrote it. Still list it in
+  "misleading_wording".
+
+Return JSON only:
+
+{{
+    "offer": {{
+        "title": "",
+        "products": [],
+        "discount": {{"type": "", "value": null, "buy": null, "get": null}},
+        "price": null,
+        "start_date": null,
+        "end_date": null,
+        "conditions": []
+    }},
+    "posts": {{"fr": "", "ar": "", "derja": ""}},
+    "evidence": {{"price": null, "discount": null, "start_date": null, "end_date": null}},
+    "ambiguous": [],
+    "misleading_wording": []
+}}
+
+Each item in "ambiguous" is {{"field": "...", "question": "..."}}, where
+"field" is one of: products, price or discount, start_date, end_date, conditions.
